@@ -1,0 +1,9 @@
+streamlit
+tensorflow
+numpy
+opencv-python-headless
+pillow
+pandas
+lime
+scikit-image
+matplotlib
